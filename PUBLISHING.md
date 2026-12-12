@@ -1,5 +1,10 @@
 # Publishing Guide for tr-file
 
+> Releases publish from CI: bump `version` in `package.json` and push to `master`;
+> `.github/workflows/publish.yml` publishes every version that is not on npm yet
+> (npm trusted publishing, no token) and tags the commit.
+> The manual steps below are the fallback.
+
 ## � [Try the Live Demo](https://tr-file.checkleaked.cc)
 
 Test tr-file directly in your browser with our interactive demo! Upload JSON files or paste JSON content to see real-time translations.
